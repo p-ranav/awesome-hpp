@@ -136,6 +136,7 @@
 
 | Library  | Stars |  Description | License  |
 |--- | ---| ---|--- |
+| [Leaves](https://github.com/kochelmonster/leaves) | A high-performance, header-only C++20 embedded key-value database with ACID transactions, copy-on-write snapshots, lock-free readers, multi-writer support, and deterministic replication. | Leaves Community License 1.0 |
 | [OTL](http://otl.sourceforge.net/) | | Oracle, ODBC and DB2-CLI Template Library. | OpenBSD |
 
 ## Data Formats
